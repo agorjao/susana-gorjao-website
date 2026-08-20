@@ -14,10 +14,17 @@ const adminRouter = require("./routes/admin");
 
 const app = express();
 
-// Only the site's own front end is allowed to call this API from a browser.
+// Only the site's own front end(s) are allowed to call this API from a
+// browser. FRONTEND_URL can be one origin or a comma-separated list (e.g.
+// "http://localhost:8000,https://susanagorjao.com") so local dev and the
+// live deployed site both work without editing this back and forth.
+const allowedOrigins = (process.env.FRONTEND_URL || "http://localhost:8000")
+  .split(",")
+  .map((s) => s.trim());
+
 app.use(
   cors({
-    origin: process.env.FRONTEND_URL || "http://localhost:8000",
+    origin: allowedOrigins,
   })
 );
 

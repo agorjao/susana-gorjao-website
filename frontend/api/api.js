@@ -4,8 +4,17 @@
   running separately at API_BASE. This is the one place that knows the
   backend's address and how to attach the login token, so every other
   script just calls `Api.get(...)` / `Api.post(...)` etc.
+
+  API_BASE picks itself automatically: on your Mac (localhost) it talks to
+  the local backend; anywhere else (the real deployed site) it talks to
+  PRODUCTION_API_BASE below. Once the backend is actually deployed
+  (Railway/Render/etc.), replace the placeholder URL on the next line with
+  its real address — that's the only edit needed to go live.
 */
-const API_BASE = "http://localhost:4000/api";
+const PRODUCTION_API_BASE = "https://REPLACE-WITH-YOUR-DEPLOYED-BACKEND-URL.example.com/api";
+
+const isLocal = ["localhost", "127.0.0.1"].includes(window.location.hostname);
+const API_BASE = isLocal ? "http://localhost:4000/api" : PRODUCTION_API_BASE;
 
 const Api = {
   async request(path, { method = "GET", body, auth = false } = {}) {
