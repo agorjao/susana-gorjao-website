@@ -14,6 +14,13 @@ const adminRouter = require("./routes/admin");
 
 const app = express();
 
+// Deploy hosts (Render, Railway, etc.) put the app behind a reverse proxy.
+// Without this, Express sees every request as coming from the proxy's IP
+// instead of the real visitor's — breaking IP-based rate limiting (every
+// visitor would share one limit) and any code that trusts req.ip. Safe to
+// leave on locally too; there's no proxy in front of it in dev.
+app.set("trust proxy", 1);
+
 // Only the site's own front end(s) are allowed to call this API from a
 // browser. FRONTEND_URL can be one origin or a comma-separated list (e.g.
 // "http://localhost:8000,https://susanagorjao.com") so local dev and the
