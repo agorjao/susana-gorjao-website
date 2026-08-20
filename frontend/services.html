@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — SUSANA GORJÃO</title>
+  <meta name="description" content="Custom design consultations, resizing, repairs, engraving, appraisals, and bespoke commissions at SUSANA GORJÃO." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,10 85,38 50,90 15,38' fill='%230A0A0A'/%3E%3Cpolygon points='50,10 85,38 50,50' fill='%23FAFAFA' fill-opacity='0.25'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">SUSANA&nbsp;GORJÃO</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="services.html" aria-current="page">Services</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Me</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" data-cart-open aria-label="Open cart">
+          <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-badge" data-cart-badge hidden><span>0</span></span>
+        </button>
+        <a href="account.html" class="icon-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-7 8-7s8 3 8 7"/></svg>
+        </a>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="23"/><line x1="4.2" y1="4.2" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.8" y2="19.8"/><line x1="1" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="23" y2="12"/><line x1="4.2" y1="19.8" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.8" y2="4.2"/></svg>
+        </button>
+        <button type="button" class="icon-btn hamburger" data-menu-open aria-label="Open menu">
+          <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" hidden aria-label="Mobile menu">
+    <div class="mobile-menu-head container" style="padding:0;">
+      <a href="index.html" class="logo">SUSANA&nbsp;GORJÃO</a>
+      <button type="button" class="icon-btn" data-menu-close aria-label="Close menu">
+        <svg viewBox="0 0 24 24"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-menu-links container" aria-label="Mobile primary" style="padding:0;">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About Me</a>
+      <a href="account.html">Account</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <div class="search-overlay" id="search-overlay" hidden role="dialog" aria-modal="true" aria-label="Search">
+    <div class="container" style="position:relative;">
+      <button type="button" class="icon-btn modal-close" data-search-close aria-label="Close search" style="position:absolute;top:0;right:1rem;">
+        <svg viewBox="0 0 24 24"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg>
+      </button>
+      <div class="search-input-row">
+        <svg viewBox="0 0 24 24" width="22" height="22" style="stroke:currentColor;fill:none;flex-shrink:0;"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        <input type="text" id="search-input" placeholder="Search products, services..." aria-label="Search" />
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <div class="container page-header">
+      <span class="eyebrow">In the Studio</span>
+      <h1>Services</h1>
+      <p class="lede" style="margin-top:0.5rem;">From a first consultation to a finished heirloom, carried out entirely in-house.</p>
+    </div>
+    <div class="container section" style="padding-top:1rem;">
+      <div class="grid grid-3" id="services-grid"></div>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="logo" style="margin-bottom:1rem;">SUSANA&nbsp;GORJÃO</p>
+          <p class="small" style="max-width:32ch;">Independent fine jewellery, designed and finished by hand in our studio.</p>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="products.html?category=rings">Rings</a></li>
+            <li><a href="products.html?category=necklaces">Necklaces</a></li>
+            <li><a href="services.html">Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="booking.html">Book a Fitting</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="account.html">Account</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="shipping-returns.html">Shipping &amp; Returns</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SUSANA GORJÃO. All rights reserved.</span>
+        <span><a href="admin.html">Studio Admin</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/svg-placeholders.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/toast.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/search.js"></script>
+  <script src="api/api.js"></script>
+  <script src="api/catalog.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      const grid = document.getElementById("services-grid");
+      let services;
+      try {
+        services = await Catalog.fetchServices();
+      } catch (err) {
+        grid.innerHTML = `<p class="no-results">Couldn't load services: ${err.message}</p>`;
+        return;
+      }
+      grid.innerHTML = services.map((s) => `
+        <div class="service-card reveal" id="${s.slug}">
+          <h3 style="font-family:var(--font-body);font-size:1.1rem;">${s.name}</h3>
+          <p class="small">${s.description}</p>
+          <div class="price-row">
+            <span>${s.duration}</span>
+            <span>From $${s.startingPrice.toLocaleString()}</span>
+          </div>
+          <a href="booking.html?service=${s.slug}" class="btn btn-outline btn-block" style="margin-top:0.5rem;">Book Now</a>
+        </div>
+      `).join("");
+      document.querySelectorAll("#services-grid .reveal").forEach(el => el.classList.add("is-visible"));
+    });
+  </script>
+</body>
+</html>

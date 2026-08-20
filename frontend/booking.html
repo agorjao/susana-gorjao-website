@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book an Appointment — SUSANA GORJÃO</title>
+  <meta name="description" content="Book a fitting, consultation, or repair appointment with SUSANA GORJÃO." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,10 85,38 50,90 15,38' fill='%230A0A0A'/%3E%3Cpolygon points='50,10 85,38 50,50' fill='%23FAFAFA' fill-opacity='0.25'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">SUSANA&nbsp;GORJÃO</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="services.html" aria-current="page">Services</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Me</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" data-cart-open aria-label="Open cart">
+          <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-badge" data-cart-badge hidden><span>0</span></span>
+        </button>
+        <a href="account.html" class="icon-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-7 8-7s8 3 8 7"/></svg>
+        </a>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="23"/><line x1="4.2" y1="4.2" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.8" y2="19.8"/><line x1="1" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="23" y2="12"/><line x1="4.2" y1="19.8" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.8" y2="4.2"/></svg>
+        </button>
+        <button type="button" class="icon-btn hamburger" data-menu-open aria-label="Open menu">
+          <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" hidden aria-label="Mobile menu">
+    <div class="mobile-menu-head container" style="padding:0;">
+      <a href="index.html" class="logo">SUSANA&nbsp;GORJÃO</a>
+      <button type="button" class="icon-btn" data-menu-close aria-label="Close menu">
+        <svg viewBox="0 0 24 24"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-menu-links container" aria-label="Mobile primary" style="padding:0;">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About Me</a>
+      <a href="account.html">Account</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <div class="search-overlay" id="search-overlay" hidden role="dialog" aria-modal="true" aria-label="Search">
+    <div class="container" style="position:relative;">
+      <button type="button" class="icon-btn modal-close" data-search-close aria-label="Close search" style="position:absolute;top:0;right:1rem;">
+        <svg viewBox="0 0 24 24"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg>
+      </button>
+      <div class="search-input-row">
+        <svg viewBox="0 0 24 24" width="22" height="22" style="stroke:currentColor;fill:none;flex-shrink:0;"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        <input type="text" id="search-input" placeholder="Search products, services..." aria-label="Search" />
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <div class="container page-header">
+      <span class="eyebrow">Book a Fitting</span>
+      <h1>Reserve Your Appointment</h1>
+    </div>
+    <div class="container section" style="padding-top:1rem;max-width:760px;">
+      <div class="step-indicator" aria-hidden="true">
+        <div class="step is-active" data-step-indicator="1"></div>
+        <div class="step" data-step-indicator="2"></div>
+        <div class="step" data-step-indicator="3"></div>
+        <div class="step" data-step-indicator="4"></div>
+      </div>
+
+      <section class="booking-step is-active" id="step-1" aria-labelledby="step-1-heading">
+        <h2 id="step-1-heading" style="font-size:1.5rem;">1. Choose a Service</h2>
+        <div class="grid grid-2" id="service-select-grid" style="margin-top:1.5rem;"></div>
+        <div class="flex" style="justify-content:flex-end;margin-top:2rem;">
+          <button type="button" class="btn" data-next="2">Continue</button>
+        </div>
+      </section>
+
+      <section class="booking-step" id="step-2" aria-labelledby="step-2-heading">
+        <h2 id="step-2-heading" style="font-size:1.5rem;">2. Pick a Date &amp; Time</h2>
+        <div class="calendar" id="calendar" style="margin-top:1.5rem;"></div>
+        <div class="time-grid" id="time-grid"></div>
+        <div class="flex-between" style="margin-top:2rem;">
+          <button type="button" class="btn-ghost" data-prev="1">Back</button>
+          <button type="button" class="btn" data-next="3" id="to-step-3" disabled>Continue</button>
+        </div>
+      </section>
+
+      <section class="booking-step" id="step-3" aria-labelledby="step-3-heading">
+        <h2 id="step-3-heading" style="font-size:1.5rem;">3. Your Details</h2>
+        <form id="contact-form" novalidate style="margin-top:1.5rem;">
+          <div class="field" id="field-name">
+            <label for="b-name">Full Name</label>
+            <input type="text" id="b-name" required />
+            <span class="field-error">Please enter your name.</span>
+          </div>
+          <div class="field" id="field-email">
+            <label for="b-email">Email</label>
+            <input type="email" id="b-email" required />
+            <span class="field-error">Please enter a valid email address.</span>
+          </div>
+          <div class="field" id="field-phone">
+            <label for="b-phone">Phone</label>
+            <input type="tel" id="b-phone" required />
+            <span class="field-error">Please enter a valid phone number.</span>
+          </div>
+          <div class="field">
+            <label for="b-notes">Notes (optional)</label>
+            <textarea id="b-notes" rows="3"></textarea>
+          </div>
+        </form>
+
+        <div id="deposit-section" hidden style="margin-top:1.5rem;">
+          <h3 style="font-size:1rem;margin-bottom:0.5rem;">Deposit Required</h3>
+          <p class="small" id="deposit-amount-note" style="margin-bottom:1rem;"></p>
+          <p class="small" style="margin-bottom:1rem;">Test mode — use card number 4242 4242 4242 4242, any future expiry, any CVC.</p>
+          <div id="stripe-deposit-card-element" class="stripe-card-element"></div>
+          <p class="small" id="deposit-card-error" role="alert" style="display:none;margin-top:0.5rem;"></p>
+        </div>
+
+        <p class="small" id="booking-error" role="alert" style="display:none;margin-top:1rem;"></p>
+        <div class="flex-between" style="margin-top:2rem;">
+          <button type="button" class="btn-ghost" data-prev="2">Back</button>
+          <button type="button" class="btn" id="submit-booking">Confirm Booking</button>
+        </div>
+      </section>
+
+      <section class="booking-step" id="step-4" aria-labelledby="step-4-heading">
+        <h2 id="step-4-heading" style="font-size:1.5rem;">4. Confirmed</h2>
+        <p class="small" style="margin:1rem 0 2rem;">Your appointment has been saved to our schedule. A confirmation email would be sent here in production; that part isn't connected yet — see the preview below.</p>
+        <div class="summary-box" id="booking-summary" style="margin-bottom:2rem;"></div>
+        <span class="eyebrow">Email Preview</span>
+        <div class="email-preview" style="margin-top:1rem;">
+          <div class="email-preview-head">Preview only — in production this would be sent via a transactional email service.</div>
+          <div class="email-preview-body" id="email-preview-body"></div>
+        </div>
+        <div class="flex" style="justify-content:center;margin-top:2rem;">
+          <a href="index.html" class="btn btn-outline">Return Home</a>
+        </div>
+      </section>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="logo" style="margin-bottom:1rem;">SUSANA&nbsp;GORJÃO</p>
+          <p class="small" style="max-width:32ch;">Independent fine jewellery, designed and finished by hand in our studio.</p>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="products.html?category=rings">Rings</a></li>
+            <li><a href="products.html?category=necklaces">Necklaces</a></li>
+            <li><a href="services.html">Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="booking.html">Book a Fitting</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="account.html">Account</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="shipping-returns.html">Shipping &amp; Returns</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SUSANA GORJÃO. All rights reserved.</span>
+        <span><a href="admin.html">Studio Admin</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/svg-placeholders.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/toast.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/search.js"></script>
+  <script src="api/api.js"></script>
+  <script src="api/auth.js"></script>
+  <script src="api/catalog.js"></script>
+  <script src="api/stripe-config.js"></script>
+  <script src="https://js.stripe.com/v3/"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>

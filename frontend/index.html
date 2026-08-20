@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SUSANA GORJÃO — Independent Fine Jewellery</title>
+  <meta name="description" content="SUSANA GORJÃO is an independent fine jewellery studio designing and hand-finishing rings, necklaces, earrings, bracelets, and bespoke commissions." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,10 85,38 50,90 15,38' fill='%230A0A0A'/%3E%3Cpolygon points='50,10 85,38 50,50' fill='%23FAFAFA' fill-opacity='0.25'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+<body data-transparent-hero>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">SUSANA&nbsp;GORJÃO</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="services.html">Services</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Me</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" data-cart-open aria-label="Open cart">
+          <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-badge" data-cart-badge hidden><span>0</span></span>
+        </button>
+        <a href="account.html" class="icon-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-7 8-7s8 3 8 7"/></svg>
+        </a>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="23"/><line x1="4.2" y1="4.2" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.8" y2="19.8"/><line x1="1" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="23" y2="12"/><line x1="4.2" y1="19.8" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.8" y2="4.2"/></svg>
+        </button>
+        <button type="button" class="icon-btn hamburger" data-menu-open aria-label="Open menu">
+          <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" hidden aria-label="Mobile menu">
+    <div class="mobile-menu-head container" style="padding:0;">
+      <a href="index.html" class="logo">SUSANA&nbsp;GORJÃO</a>
+      <button type="button" class="icon-btn" data-menu-close aria-label="Close menu">
+        <svg viewBox="0 0 24 24"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-menu-links container" aria-label="Mobile primary" style="padding:0;">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About Me</a>
+      <a href="account.html">Account</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <div class="search-overlay" id="search-overlay" hidden role="dialog" aria-modal="true" aria-label="Search">
+    <div class="container" style="position:relative;">
+      <button type="button" class="icon-btn modal-close" data-search-close aria-label="Close search" style="position:absolute;top:0;right:1rem;">
+        <svg viewBox="0 0 24 24"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg>
+      </button>
+      <div class="search-input-row">
+        <svg viewBox="0 0 24 24" width="22" height="22" style="stroke:currentColor;fill:none;flex-shrink:0;"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+        <input type="text" id="search-input" placeholder="Search products, services..." aria-label="Search" />
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="hero">
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="currentColor" stroke-width="1"><ellipse cx="400" cy="500" rx="260" ry="110" stroke-opacity="0.5"/><path d="M300 380 L400 120 L500 380 Z" stroke-opacity="0.5"/><circle cx="400" cy="230" r="34" stroke-opacity="0.5"/></g></svg>
+      </div>
+      <div class="container hero-content">
+        <span class="eyebrow">Independent Fine Jewellery</span>
+        <h1 class="display">Jewellery, made deliberately.</h1>
+        <p class="lede">Atelier pieces, designed and finished by hand — one setting, one stone, one client at a time.</p>
+        <a href="products.html" class="btn">Explore the Collection</a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head reveal flex-between">
+        <div>
+          <span class="eyebrow">Featured</span>
+          <h2>New &amp; Notable</h2>
+        </div>
+        <a href="products.html" class="btn-ghost">View all products</a>
+      </div>
+      <div class="scroll-row reveal" id="featured-row" aria-label="Featured products"></div>
+    </section>
+
+    <section class="section" style="background:var(--surface);">
+      <div class="container grid grid-2" style="align-items:center;">
+        <div class="reveal about-hero-art flex-center" aria-hidden="true">
+          <svg viewBox="0 0 800 800" width="55%" style="stroke:currentColor;fill:none;"><path d="M180 180 C180 420 620 420 620 180" stroke-width="3"/><circle cx="400" cy="400" r="16" stroke-width="3"/></svg>
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">The Atelier</span>
+          <h2 style="margin:0.75rem 0 1.25rem;">A decade at one bench.</h2>
+          <p class="lede">We started with a single bench, a loupe, and a conviction that jewellery should be made slowly. A decade on, the studio has grown but the method has not: every piece still passes through the same hands that first shaped it.</p>
+          <a href="about.html" class="btn btn-outline" style="margin-top:1.75rem;">Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">In the Studio</span>
+        <h2>Services</h2>
+      </div>
+      <div class="grid grid-4 reveal">
+        <a href="services.html#design-consultation" class="service-card">
+          <h3 style="font-family:var(--font-body);font-size:1.05rem;">Design Consultation</h3>
+          <p class="small">A seated conversation about materials, stones, and form.</p>
+        </a>
+        <a href="services.html#resizing" class="service-card">
+          <h3 style="font-family:var(--font-body);font-size:1.05rem;">Resizing</h3>
+          <p class="small">Precise in-house resizing with minimal disruption.</p>
+        </a>
+        <a href="services.html#repairs" class="service-card">
+          <h3 style="font-family:var(--font-body);font-size:1.05rem;">Repairs &amp; Restoration</h3>
+          <p class="small">Structural restoration for our pieces and heirlooms alike.</p>
+        </a>
+        <a href="services.html#bespoke-commissions" class="service-card">
+          <h3 style="font-family:var(--font-body);font-size:1.05rem;">Bespoke Commissions</h3>
+          <p class="small">A full commission from first sketch to finished piece.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Elsewhere</span>
+        <h2>Press &amp; Journal</h2>
+      </div>
+      <div class="press-strip reveal">
+        <div class="press-tile">Vogue</div>
+        <div class="press-tile">Elle</div>
+        <div class="press-tile">WWD</div>
+        <div class="press-tile">The Cut</div>
+        <div class="press-tile">Robb Report</div>
+        <div class="press-tile">Selects</div>
+      </div>
+    </section>
+
+    <section class="container reveal" style="padding-bottom:0;">
+      <div class="newsletter">
+        <span class="eyebrow">Stay Close</span>
+        <h2 style="margin-top:0.75rem;">Join the mailing list</h2>
+        <p class="small" style="margin-top:0.5rem;">New pieces, atelier notes, and first access to limited releases.</p>
+        <form id="newsletter-form" novalidate>
+          <div class="field" style="flex:1;margin-bottom:0;">
+            <label for="newsletter-email" class="visually-hidden">Email address</label>
+            <input type="email" id="newsletter-email" placeholder="Email address" required />
+            <span class="field-error" id="newsletter-error">Please enter a valid email address.</span>
+          </div>
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="logo" style="margin-bottom:1rem;">SUSANA&nbsp;GORJÃO</p>
+          <p class="small" style="max-width:32ch;">Independent fine jewellery, designed and finished by hand in our studio.</p>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="products.html?category=rings">Rings</a></li>
+            <li><a href="products.html?category=necklaces">Necklaces</a></li>
+            <li><a href="services.html">Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="booking.html">Book a Fitting</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="account.html">Account</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="shipping-returns.html">Shipping &amp; Returns</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SUSANA GORJÃO. All rights reserved.</span>
+        <span><a href="admin.html">Studio Admin</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/svg-placeholders.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/toast.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/search.js"></script>
+<script>
+    // Simulated skeleton loading (~500ms) then render featured products from data.js
+    document.addEventListener("DOMContentLoaded", () => {
+      const row = document.getElementById("featured-row");
+      row.innerHTML = Array.from({ length: 4 }).map(() => `
+        <div class="skeleton-card"><div class="skeleton-block"></div><div class="skeleton-line"></div><div class="skeleton-line short"></div></div>
+      `).join("");
+      setTimeout(() => {
+        const featured = PRODUCTS.filter(p => p.isNew || p.oneOfKind).slice(0, 8);
+        row.innerHTML = featured.map(renderProductCard).join("");
+        wireProductCards(row);
+      }, 500);
+    });
+
+    function renderProductCard(p) {
+      const wished = Wishlist.has(p.slug);
+      const soldOut = p.availability === "sold-out";
+      const priceLabel = p.price > 0 ? "$" + p.price.toLocaleString() : "Price on request";
+      return `
+      <article class="product-card ${soldOut ? "product-sold-out" : ""}" data-slug="${p.slug}">
+        <div class="product-media">
+          ${p.isNew ? '<span class="product-badge">New</span>' : (p.oneOfKind ? '<span class="product-badge">One of a Kind</span>' : "")}
+          <div class="media-icon-btn wishlist-btn ${wished ? "is-active" : ""}" role="button" tabindex="0" aria-pressed="${wished}" aria-label="${wished ? "Remove from wishlist" : "Add to wishlist"}" data-wishlist-toggle="${p.slug}">
+            <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-8.5C.8 8.8 2.5 5 6 5c2 0 3.3 1.2 4 2.3C10.7 6.2 12 5 14 5c3.5 0 5.2 3.8 3.5 7.5C19 16.65 12 21 12 21z"/></svg>
+          </div>
+          <a href="product.html?slug=${p.slug}" aria-label="View ${p.name}">${productArt(p.category, 0, p.name).replace('class="placeholder-svg"', 'class="placeholder-svg angle-1"')}${productArt(p.category, 1, p.name).replace('class="placeholder-svg"', 'class="placeholder-svg angle-2"')}</a>
+        </div>
+        <div class="product-info">
+          <a href="product.html?slug=${p.slug}"><span class="product-name">${p.name}</span></a>
+          <span class="product-meta">${p.material}</span>
+          <span class="product-price">${priceLabel}</span>
+        </div>
+      </article>`;
+    }
+
+    function wireProductCards(scope) {
+      scope.querySelectorAll("[data-wishlist-toggle]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const slug = btn.dataset.wishlistToggle;
+          const isNow = Wishlist.toggle(slug);
+          btn.classList.toggle("is-active", isNow);
+          btn.setAttribute("aria-pressed", String(isNow));
+          Toast.show(isNow ? "Added to wishlist" : "Removed from wishlist");
+        });
+        btn.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); btn.click(); } });
+      });
+    }
+
+    // Newsletter form: client-validated only, no real submission endpoint here.
+    document.getElementById("newsletter-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const field = document.getElementById("newsletter-email").closest(".field");
+      const input = document.getElementById("newsletter-email");
+      const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value);
+      field.classList.toggle("has-error", !valid);
+      if (valid) { Toast.show("You're on the list. Welcome."); e.target.reset(); }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+require("dotenv").config();
+
+const express = require("express");
+const cors = require("cors");
+const rateLimit = require("express-rate-limit");
+
+const productsRouter = require("./routes/products");
+const servicesRouter = require("./routes/services");
+const contentRouter = require("./routes/content");
+const authRouter = require("./routes/auth");
+const ordersRouter = require("./routes/orders");
+const bookingsRouter = require("./routes/bookings");
+const adminRouter = require("./routes/admin");
+
+const app = express();
+
+// Only the site's own front end is allowed to call this API from a browser.
+app.use(
+  cors({
+    origin: process.env.FRONTEND_URL || "http://localhost:8000",
+  })
+);
+
+app.use(express.json());
+
+// Basic abuse protection: no single IP can hammer the API. Individual
+// sensitive routes (login, checkout, booking, contact) will layer on
+// stricter limits later.
+app.use(
+  rateLimit({
+    windowMs: 15 * 60 * 1000,
+    max: 300,
+    standardHeaders: true,
+    legacyHeaders: false,
+  })
+);
+
+app.get("/api/health", (req, res) => {
+  res.json({ status: "ok" });
+});
+
+app.use("/api/products", productsRouter);
+app.use("/api/services", servicesRouter);
+app.use("/api/content", contentRouter);
+app.use("/api/auth", authRouter);
+app.use("/api/orders", ordersRouter);
+app.use("/api/bookings", bookingsRouter);
+app.use("/api/admin", adminRouter);
+
+// 404 for anything that didn't match a route above.
+app.use((req, res) => {
+  res.status(404).json({ error: "Not found" });
+});
+
+// Catch-all error handler — every asyncHandler-wrapped route funnels
+// unexpected errors here instead of crashing the server or hanging.
+app.use((err, req, res, next) => {
+  if (err.status) {
+    return res.status(err.status).json({ error: err.message });
+  }
+  console.error(err);
+  res.status(500).json({ error: "Something went wrong on our end." });
+});
+
+const PORT = process.env.PORT || 4000;
+app.listen(PORT, () => {
+  console.log(`Atelier Noir API running at http://localhost:${PORT}`);
+});
